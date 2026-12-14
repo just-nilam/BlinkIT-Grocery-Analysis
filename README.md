@@ -16,10 +16,9 @@ This project focuses on analyzing BlinkIT grocery data using Microsoft Excel to 
 - Understand product and outlet performance.
 - Identify important business insights.
 - Present findings using charts and dashboards.
+## Dashboard Preview
 
-## Project Files
-- Excel project file
-- Dashboard and analysis
+![BlinkIT Grocery Dashboard](BlinkIT-Grocery-Dashboard.png)
 
 ## Skills Demonstrated
 Data Analysis, Excel, Data Visualization and Business Insights.
